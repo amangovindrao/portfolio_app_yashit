@@ -1,0 +1,36 @@
+{
+  "@@locale": "es",
+  "appName": "PortfolioOS",
+  "tagline": "Tu identidad digital. Gestionada con elegancia.",
+
+  "actionRetry": "Reintentar",
+  "actionCancel": "Cancelar",
+  "actionSave": "Guardar",
+  "actionDelete": "Eliminar",
+  "errorGeneric": "Algo salió mal. Inténtalo de nuevo.",
+
+  "navDashboard": "Panel",
+  "navVault": "Bóveda",
+  "navSearch": "Buscar",
+  "navWorkspace": "Espacio de trabajo",
+  "navSettings": "Ajustes",
+  "navProfile": "Perfil",
+
+  "settingsTitle": "Ajustes",
+  "settingsAppearance": "Apariencia",
+  "settingsThemeVariant": "Tema",
+  "settingsThemeMode": "Modo de tema",
+  "settingsModeSystem": "Sistema",
+  "settingsModeLight": "Claro",
+  "settingsModeDark": "Oscuro",
+  "settingsAccessibility": "Accesibilidad",
+  "settingsReduceMotion": "Reducir movimiento",
+  "settingsHighContrast": "Alto contraste",
+  "settingsTextSize": "Tamaño del texto",
+  "settingsLanguage": "Idioma",
+  "languageSystem": "Predeterminado del sistema",
+
+  "membersTitle": "Miembros",
+  "membersInvite": "Invitar",
+  "profileTitle": "Perfil"
+}

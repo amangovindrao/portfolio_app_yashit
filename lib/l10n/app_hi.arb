@@ -1,0 +1,36 @@
+{
+  "@@locale": "hi",
+  "appName": "PortfolioOS",
+  "tagline": "आपकी डिजिटल पहचान। ख़ूबसूरती से प्रबंधित।",
+
+  "actionRetry": "पुनः प्रयास करें",
+  "actionCancel": "रद्द करें",
+  "actionSave": "सहेजें",
+  "actionDelete": "हटाएँ",
+  "errorGeneric": "कुछ गड़बड़ हो गई। कृपया पुनः प्रयास करें।",
+
+  "navDashboard": "डैशबोर्ड",
+  "navVault": "वॉल्ट",
+  "navSearch": "खोज",
+  "navWorkspace": "कार्यक्षेत्र",
+  "navSettings": "सेटिंग्स",
+  "navProfile": "प्रोफ़ाइल",
+
+  "settingsTitle": "सेटिंग्स",
+  "settingsAppearance": "रूप",
+  "settingsThemeVariant": "थीम",
+  "settingsThemeMode": "थीम मोड",
+  "settingsModeSystem": "सिस्टम",
+  "settingsModeLight": "लाइट",
+  "settingsModeDark": "डार्क",
+  "settingsAccessibility": "सुगम्यता",
+  "settingsReduceMotion": "मोशन कम करें",
+  "settingsHighContrast": "उच्च कंट्रास्ट",
+  "settingsTextSize": "टेक्स्ट आकार",
+  "settingsLanguage": "भाषा",
+  "languageSystem": "सिस्टम डिफ़ॉल्ट",
+
+  "membersTitle": "सदस्य",
+  "membersInvite": "आमंत्रित करें",
+  "profileTitle": "प्रोफ़ाइल"
+}

@@ -1,0 +1,35 @@
+# Strict, enterprise-grade static analysis powered by Very Good Analysis.
+include: package:very_good_analysis/analysis_options.yaml
+
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/*.gr.dart"
+    - "**/*.config.dart"
+    - "lib/l10n/generated/**"
+    - "build/**"
+  language:
+    strict-casts: true
+    strict-inference: true
+    strict-raw-types: true
+  errors:
+    # Treat missing awaits and dead code as errors in CI.
+    unawaited_futures: error
+    invalid_annotation_target: ignore
+
+linter:
+  rules:
+    public_member_api_docs: false       # Relaxed for app (vs. package) code.
+    lines_longer_than_80_chars: false    # 100-char lines, IDE-formatted.
+    flutter_style_todos: false
+    one_member_abstracts: false          # We intentionally use 1-method ports.
+    # We standardise on relative imports *within* lib/ (clean & refactor-safe).
+    always_use_package_imports: false
+    prefer_relative_imports: true
+    # Intentional readability/structure choices in foundation code:
+    avoid_redundant_argument_values: false
+    cascade_invocations: false
+    sort_constructors_first: false
+    sort_pub_dependencies: false         # Dependencies are grouped by concern.
+    comment_references: false            # Docs may reference external symbols.

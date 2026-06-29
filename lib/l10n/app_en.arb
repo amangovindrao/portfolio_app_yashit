@@ -1,0 +1,38 @@
+{
+  "@@locale": "en",
+  "appName": "PortfolioOS",
+  "@appName": { "description": "The application name." },
+  "tagline": "Your Digital Identity. Beautifully Managed.",
+  "@tagline": { "description": "Marketing tagline." },
+
+  "actionRetry": "Retry",
+  "actionCancel": "Cancel",
+  "actionSave": "Save",
+  "actionDelete": "Delete",
+  "errorGeneric": "Something went wrong. Please try again.",
+
+  "navDashboard": "Dashboard",
+  "navVault": "Vault",
+  "navSearch": "Search",
+  "navWorkspace": "Workspace",
+  "navSettings": "Settings",
+  "navProfile": "Profile",
+
+  "settingsTitle": "Settings",
+  "settingsAppearance": "Appearance",
+  "settingsThemeVariant": "Theme",
+  "settingsThemeMode": "Theme mode",
+  "settingsModeSystem": "System",
+  "settingsModeLight": "Light",
+  "settingsModeDark": "Dark",
+  "settingsAccessibility": "Accessibility",
+  "settingsReduceMotion": "Reduce motion",
+  "settingsHighContrast": "High contrast",
+  "settingsTextSize": "Text size",
+  "settingsLanguage": "Language",
+  "languageSystem": "System default",
+
+  "membersTitle": "Members",
+  "membersInvite": "Invite",
+  "profileTitle": "Profile"
+}

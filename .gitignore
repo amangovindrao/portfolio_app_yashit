@@ -1,0 +1,77 @@
+# Miscellaneous
+*.class
+*.log
+*.pyc
+*.swp
+.DS_Store
+.atom/
+.build/
+.buildlog/
+.history
+.svn/
+.swiftpm/
+migrate_working_dir/
+
+# IntelliJ related
+*.iml
+*.ipr
+*.iws
+.idea/
+
+# The .vscode folder contains launch configuration and tasks you configure in
+# VS Code which you may wish to be included in version control, so this line
+# is commented out by default.
+#.vscode/
+
+# Flutter/Dart/Pub related
+**/doc/api/
+**/ios/Flutter/.last_build_id
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+/build/
+
+# Symbolication related
+app.*.symbols
+
+# Obfuscation related
+app.*.map.json
+
+# Android Studio will place build artifacts here
+/android/app/debug
+/android/app/profile
+/android/app/release
+
+# ── PortfolioOS additions ────────────────────────────────────────────────────
+
+# Secrets & environment (NEVER commit real values; .env.example is the template)
+.env
+.env.*
+!.env.example
+
+# Firebase generated config
+lib/firebase_options.dart
+**/google-services.json
+**/GoogleService-Info.plist
+.firebase/
+
+# Generated code (regenerated via build_runner)
+*.g.dart
+*.freezed.dart
+*.config.dart
+*.mocks.dart
+lib/l10n/generated/
+
+# Supabase local
+supabase/.branches/
+supabase/.temp/
+
+# Coverage & test artifacts
+coverage/
+test/.test_coverage.dart
+
+# OS / editor
+Thumbs.db
+.vscode/

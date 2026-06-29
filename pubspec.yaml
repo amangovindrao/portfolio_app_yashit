@@ -1,0 +1,153 @@
+name: portfolio_os
+description: "PortfolioOS — Your Digital Identity. Beautifully Managed. A production-grade, multi-tenant Portfolio Management Operating System."
+publish_to: 'none'
+
+# Semantic version. version_name+build_number
+version: 0.1.0+1
+
+environment:
+  sdk: ^3.8.1
+  flutter: ">=3.32.0"
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  RUNTIME DEPENDENCIES
+#  Every dependency below is justified in README.md / ARCHITECTURE.md.
+# ─────────────────────────────────────────────────────────────────────────────
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # ── UI / Icons ────────────────────────────────────────────────────────────
+  cupertino_icons: ^1.0.8           # Apple-style iconography for premium UI.
+
+  # ── State Management ───────────────────────────────────────────────────────
+  flutter_riverpod: ^2.6.1          # Compile-safe, testable, scoped state mgmt.
+  riverpod_annotation: ^2.6.1       # Codegen annotations for providers.
+
+  # ── Routing ────────────────────────────────────────────────────────────────
+  go_router: ^14.6.2                # Declarative, deep-link & guard friendly.
+
+  # ── Dependency Injection ─────────────────────────────────────────────────--
+  get_it: ^8.0.3                    # Service locator for infra/services.
+  injectable: ^2.5.0                # Optional codegen layer over get_it.
+
+  # ── Models / Immutability / Serialization ───────────────────────────────────
+  freezed_annotation: ^2.4.4        # Sealed/immutable data classes + unions.
+  json_annotation: ^4.9.0           # JSON (de)serialization annotations.
+
+  # ── Networking ───────────────────────────────────────────────────────────--
+  dio: ^5.7.0                       # HTTP client w/ interceptors + retry.
+  connectivity_plus: ^6.1.0         # Online/offline detection.
+  internet_connection_checker_plus: ^2.5.2 # Real reachability checks.
+
+  # ── Backend: Supabase ───────────────────────────────────────────────────────
+  supabase_flutter: ^2.8.0          # Auth + Postgres + Storage + Realtime.
+
+  # ── Firebase ─────────────────────────────────────────────────────────────--
+  firebase_core: ^3.8.0             # Firebase bootstrap.
+  firebase_messaging: ^15.1.5       # Push notifications (FCM).
+  firebase_analytics: ^11.3.5       # Product analytics.
+  firebase_crashlytics: ^4.1.5      # Crash + error reporting.
+
+  # ── Local Storage / Cache ───────────────────────────────────────────────────
+  hive_ce: ^2.10.1                  # Fast local KV / object cache (CE fork).
+  hive_ce_flutter: ^2.2.0           # Flutter bindings for hive_ce.
+  flutter_secure_storage: ^9.2.2    # OS-keystore backed secret storage.
+  shared_preferences: ^2.3.3        # Lightweight non-secret flags.
+  path_provider: ^2.1.5             # Resolve cache/document directories.
+
+  # ── Security / Auth UX ───────────────────────────────────────────────────--
+  local_auth: ^2.3.0                # Fingerprint / Face unlock.
+  crypto: ^3.0.6                    # Hashing / integrity helpers.
+  encrypt: ^5.0.3                   # AES encryption for the private Vault.
+
+  # ── Images / Media ──────────────────────────────────────────────────────────
+  cached_network_image: ^3.4.1      # Disk+memory cached remote images.
+  flutter_svg: ^2.0.16              # Vector asset rendering.
+  file_picker: ^8.1.6               # Single/multi/folder file selection (Vault).
+  share_plus: ^10.1.2               # Share/export decrypted files & backups.
+
+  # ── Animation / Motion ───────────────────────────────────────────────────--
+  lottie: ^3.1.3                    # JSON micro-interaction animations.
+  flutter_animate: ^4.5.2           # Declarative composable animations.
+
+  # ── Utilities ───────────────────────────────────────────────────────────--
+  logger: ^2.5.0                    # Structured, leveled logging.
+  flutter_dotenv: ^5.2.1            # Env config (.env) loading.
+  intl: ^0.20.2                     # i18n / date & number formatting.
+  uuid: ^4.5.1                      # Client-side UUID v4 generation.
+  equatable: ^2.0.7                 # Value equality for plain models.
+  collection: ^1.19.0               # Iterable/Map helpers.
+  responsive_framework: ^1.5.1      # Adaptive breakpoints across devices.
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  DEV / CODEGEN / TOOLING
+# ─────────────────────────────────────────────────────────────────────────────
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  # ── Lint ──────────────────────────────────────────────────────────────────
+  very_good_analysis: ^7.0.0        # Strict, opinionated enterprise lint set.
+
+  # ── Code Generation ─────────────────────────────────────────────────────────
+  build_runner: ^2.4.13             # Drives all generators below.
+  freezed: ^2.5.7                   # Generates immutable models/unions.
+  json_serializable: ^6.9.0         # Generates fromJson/toJson.
+  riverpod_generator: ^2.6.3        # Generates providers.
+  injectable_generator: ^2.6.2      # Generates DI registrations.
+  hive_ce_generator: ^1.8.0         # Generates Hive type adapters.
+
+  # ── Testing ─────────────────────────────────────────────────────────────--
+  mocktail: ^1.0.4                  # Null-safe mocking for unit tests.
+
+  # ── App icon generation ──────────────────────────────────────────────────
+  flutter_launcher_icons: ^0.14.1   # Generates platform launcher icons.
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  LAUNCHER ICON CONFIG (run: dart run flutter_launcher_icons)
+# ─────────────────────────────────────────────────────────────────────────────
+flutter_launcher_icons:
+  image_path: "assets/images/logo.png"
+  android: true
+  ios: true
+  web:
+    generate: true
+  windows:
+    generate: true
+  remove_alpha_ios: true
+  min_sdk_android: 21
+  adaptive_icon_background: "#14171F"
+  adaptive_icon_foreground: "assets/images/logo.png"
+
+# ─────────────────────────────────────────────────────────────────────────────
+#  FLUTTER ASSET & FONT MANIFEST
+# ─────────────────────────────────────────────────────────────────────────────
+flutter:
+  uses-material-design: true
+  generate: true                    # Enables gen_l10n localization.
+
+  assets:
+    - .env
+    - assets/images/
+    - assets/icons/
+    - assets/svg/
+    - assets/animations/
+    - assets/lottie/
+    - assets/3d/
+    - assets/videos/
+    - assets/documents/
+
+  # Fonts are declared here once the binaries are added under assets/fonts/.
+  # fonts:
+  #   - family: Inter
+  #     fonts:
+  #       - asset: assets/fonts/Inter-Regular.ttf
+  #       - asset: assets/fonts/Inter-Medium.ttf
+  #         weight: 500
+  #       - asset: assets/fonts/Inter-SemiBold.ttf
+  #         weight: 600
+  #       - asset: assets/fonts/Inter-Bold.ttf
+  #         weight: 700
